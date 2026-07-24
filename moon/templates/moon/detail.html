@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>{{ moon_object.name }}</h1>
+
+<p>
+
+{{ moon_object.description }}
+
+</p>
+
+<ul>
+
+<li>
+
+Диаметр: {{ moon_object.diameter }} км
+
+</li>
+
+<li>
+
+Глубина: {{ moon_object.depth }} км
+
+</li>
+
+<li>
+
+Температура днем: {{ moon_object.temperature_day }}°C
+
+</li>
+
+<li>
+
+Температура ночью: {{ moon_object.temperature_night }}°C
+
+</li>
+
+</ul>
+
+<a class="btn btn-secondary"
+   href="/moon/">
+
+Назад
+
+</a>
+
+{% endblock %}

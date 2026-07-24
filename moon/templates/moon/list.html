@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Все объекты Луны</h1>
+
+{% for moon in objects %}
+
+<div class="card mb-3">
+
+    <div class="card-body">
+
+        <h4>{{ moon.name }}</h4>
+
+        <a class="btn btn-primary"
+           href="/moon/object/{{ moon.id }}/">
+
+            Открыть
+
+        </a>
+
+    </div>
+
+</div>
+
+{% endfor %}
+
+{% endblock %}

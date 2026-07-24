@@ -8,5 +8,10 @@ urlpatterns = [
         "object/<int:id>/",
         views.moon_detail
     ),
+    path(
+        "",
+        views.moon_list
+    ),
+
 
 ]
